@@ -1,9 +1,25 @@
 <h1 align="center">Hi 👋, I'm Satish Naik</h1>
 <h3 align="center">A passionate programmer from India</h3>
 
-- 🌱 I’m currently learning **Full stack Web Development, Machine Learning.**
+- # Hi, I'm Satish Naik Kethavath 👋
 
-- 📫 How to reach me **kethavathsatish67@gmail.com**
+**Quant Developer | Forex Trader | CS Engineer**
+
+I build automated trading infrastructure, systematize Smart Money Concepts (SMC), and develop AI-driven applications. 
+
+### 🛠️ Tech Stack
+- **Languages:** Python, Java, C, SQL, JavaScript, HTML, CSS, Pine Script v6
+- **AI & Data:** Machine Learning, Computer Vision, NLP, NumPy, Pandas, OpenCV, TensorFlow, Scikit-learn
+- **Frameworks/Backend:** Django, Flask, MySQL, Android Studio
+- **Trading Tech:** TradingView, MetaTrader 5 (MT5), TradeLocker API, Match-Trader API
+
+### 🚀 Featured Architecture
+Currently developing a **Forex Risk Manager Bot**:
+- **Backend:** Python/Flask/APScheduler with SQLite
+- **Functionality:** 4% daily & 8% lifetime drawdown guards
+- **Integrations:** Webhook alerts to Discord/WhatsApp
+
+Let's connect: [LinkedIn](https://www.linkedin.com/in/satish-naik-kethavath) | kethavathsatish67@gmail.com
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
