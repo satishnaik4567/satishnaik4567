@@ -1,6 +1,3 @@
-<h1 align="center">Hi 👋, I'm Satish Naik</h1>
-<h3 align="center">A passionate programmer from India</h3>
-
 - # Hi, I'm Satish Naik Kethavath 👋
 
 **Quant Developer | Forex Trader | CS Engineer**
